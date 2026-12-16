@@ -1,7 +1,7 @@
 [view my Protfolio](https://prashantgautamdev.github.io/Prashant_protfolio/)
 
 
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Prashant Gautam 👋
 
 ### Aspiring Software Developer | Hackathon Enthusiast | Tech Explorer
 
@@ -45,9 +45,9 @@ An AI-powered river water quality monitoring and pollution prediction concept fo
 
 ## 🤝 Connect With Me
 
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
+- GitHub: https://github.com/prashantgautamdev/
+- LinkedIn: https://www.linkedin.com/in/prashantcode/
+- Email: goluji8812@gmail.com
 
 ---
 
